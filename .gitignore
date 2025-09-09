@@ -1,0 +1,47 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files (sensitive data)
+.env
+.env.local
+.env.*.local
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Coverage from testing
+coverage/
+.nyc_output/
+
+# Optional: lockfiles
+# Uncomment if you're only using one of these
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Optional: remove test snapshots or compiled test outputs
+*.snap
+*.spec.js
+*.test.js
+*.spec.ts
+*.test.ts

@@ -1,0 +1,35 @@
+{
+  "name": "deep-merge-ts",
+  "version": "0.0.1",
+  "description": "Project to reinforce my understanding of advanced TS types & generics. Utility for deep merging configurations, user-preferences, and micro-frontend architecture.",
+  "keywords": [
+    "deep-merge",
+    "typescript"
+  ],
+  "homepage": "https://github.com/SprayCanMan/deep-merge-ts#readme",
+  "bugs": {
+    "url": "https://github.com/SprayCanMan/deep-merge-ts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SprayCanMan/deep-merge-ts.git"
+  },
+  "license": "MIT",
+  "author": "Joshuel Patterson",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build":"tsc",
+    "test": "jest"
+    "lint":"eslint 'srce/**.*.ts'",
+    "prepare":"npm run build"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "eslint": "^9.31.0",
+    "jest": "^30.0.4",
+    "prettier": "^3.6.2",
+    "ts-jest": "^29.4.0",
+    "typescript": "^5.8.3"
+  }
+}
